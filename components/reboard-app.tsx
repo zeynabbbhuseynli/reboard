@@ -47,6 +47,7 @@ if(stage==="briefing"&&result){const meaningful=result.storylines.filter(s=>s.ty
 <a href="#changes">Changes</a>
 <a href="#priorities">Priorities</a>
 <a href="#ask">Ask</a>
+<a href="/app/connect">Google</a>
 <button className="button secondary" onClick={()=>setStage("onboarding")}>New briefing</button>
 </div>
 </nav>
@@ -127,6 +128,7 @@ return <>
 <div className="navlinks">
 <a href="#problem">The problem</a>
 <a href="#founders">Team</a>
+<a href="/app/connect">Connect Google</a>
 <a href="/privacy">Privacy</a>
 <button className="button" onClick={()=>setStage("onboarding")}>Create my briefing</button>
 </div>
