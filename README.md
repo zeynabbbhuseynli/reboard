@@ -79,17 +79,6 @@ Gmail and Calendar access is read-only. Reboard never sends messages or modifies
 
 Complete read-only Google ingestion; add GPT-5.6 chat/reply citation validation; add encrypted short-lived sessions; add Outlook and organization terminology; evaluate against human briefings.
 
-## Demo video outline
-
-- 0:00–0:20 context problem
-- 0:20–0:40 role and leave dates
-- 0:40–1:00 fixture reconstruction
-- 1:00–1:40 changes and priorities
-- 1:40–2:10 source evidence
-- 2:10–2:35 Ask Reboard
-- 2:35–2:50 editable draft
-- 2:50–3:00 GPT-5.6, Codex, privacy
-
 ## Validation
 
 ```bash
@@ -99,8 +88,5 @@ npm run typecheck
 npm run build
 ```
 
-## Founders
 
-- **Zeynab Huseynli**, Co-founder and Product Manager — cybersecurity, human behavior, product thinking, and simplifying technically functional but practically confusing systems.
-- **Ravan Sharifov**, Co-founder and Product Manager — product management, business analytics, startups, computer engineering, operations, and AI organizations.
 
