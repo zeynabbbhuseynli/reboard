@@ -1,0 +1,11 @@
+[
+{"id":"c1","kind":"calendar","date":"2026-07-08T14:00:00Z","title":"Atlas product review","attendees":["Maya Chen","Jon Bell","Leo Martinez"],"body":"Decision meeting for launch scope and timing.","project":"Atlas"},
+{"id":"c2","kind":"calendar","date":"2026-07-17T14:00:00Z","title":"Atlas launch review — canceled","attendees":["Maya Chen","Jon Bell"],"body":"Canceled to accommodate Legal.","project":"Atlas"},
+{"id":"c3","kind":"calendar","date":"2026-07-21T14:00:00Z","title":"Atlas launch review — new time","attendees":["Maya Chen","Jon Bell","Legal"],"body":"Review phased launch readiness and August 18 target.","project":"Atlas"},
+{"id":"c4","kind":"calendar","date":"2026-07-22T16:00:00Z","title":"Executive analytics readout","attendees":["Nina Patel","Leadership"],"body":"KPI readout; final deck locks July 21 at noon.","project":"Analytics"},
+{"id":"c5","kind":"calendar","date":"2026-07-14T15:00:00Z","title":"Nimbus security review","attendees":["Omar Reed","Alicia Grant"],"body":"Conditional approval pending retention clause.","project":"Nimbus"},
+{"id":"c6","kind":"calendar","date":"2026-07-23T17:00:00Z","title":"Nimbus contract checkpoint","attendees":["Alicia Grant","Omar Reed"],"body":"Confirm procurement language and owner handoff.","project":"Nimbus"},
+{"id":"c7","kind":"calendar","date":"2026-07-24T15:00:00Z","title":"Team weekly sync","attendees":["Product team"],"body":"Regular weekly status roundtable.","project":"General"},
+{"id":"c8","kind":"calendar","date":"2026-07-31T16:00:00Z","title":"Security training due","attendees":["Employee"],"body":"Complete annual compliance training.","project":"Compliance"}
+]
+

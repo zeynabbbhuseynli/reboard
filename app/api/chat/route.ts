@@ -1,0 +1,3 @@
+import { NextResponse } from "next/server";
+export async function POST(request:Request){ const {question,storylines}=await request.json(); const lower=String(question).toLowerCase(); const selected=lower.includes("deadline")?storylines.filter((s:{type:string})=>s.type==="deadline_change"):lower.includes("response")?storylines.filter((s:{responseNeeded:boolean})=>s.responseNeeded):storylines.slice(0,3); const citations=selected.flatMap((s:{id:string;evidenceSourceIds:string[]})=>[s.id,...s.evidenceSourceIds.slice(0,2)]); return NextResponse.json({answer:selected.length?selected.map((s:{headline:string;whyItMatters:string})=>`${s.headline}: ${s.whyItMatters}`).join(" "):"I could not find grounded evidence for that question.",citations}); }
+

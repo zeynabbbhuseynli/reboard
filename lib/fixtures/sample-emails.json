@@ -1,0 +1,19 @@
+[
+{"id":"e1","kind":"email","date":"2026-07-07T13:10:00Z","title":"Atlas launch review moved","sender":"Maya Chen","body":"Friday's Atlas launch review is moving to Tuesday July 21 at 10:00 AM so Legal can join. Please use the new readiness deck.","project":"Atlas"},
+{"id":"e2","kind":"email","date":"2026-07-08T15:25:00Z","title":"Decision: phased Atlas launch","sender":"Jon Bell","body":"We agreed to launch Atlas to design partners first. General availability now targets August 18.","project":"Atlas"},
+{"id":"e3","kind":"email","date":"2026-07-09T17:05:00Z","title":"Atlas owner coverage","sender":"Maya Chen","body":"Leo owns partner readiness and you remain accountable for the launch narrative when you return.","project":"Atlas"},
+{"id":"e4","kind":"email","date":"2026-07-10T12:00:00Z","title":"New analytics deadline","sender":"Nina Patel","body":"The executive analytics readout moved from July 24 to July 22. We need your KPI commentary by noon Tuesday.","project":"Analytics"},
+{"id":"e5","kind":"email","date":"2026-07-11T14:40:00Z","title":"Data quality risk","sender":"Nina Patel","body":"Mobile conversion is undercounting by roughly 8%. Do not use the current figure in the executive readout.","project":"Analytics"},
+{"id":"e6","kind":"email","date":"2026-07-13T16:20:00Z","title":"KPI commentary needed","sender":"Nina Patel","body":"Could you reply by Tuesday 11 AM with the narrative? The deck locks at noon.","project":"Analytics"},
+{"id":"e7","kind":"email","date":"2026-07-14T11:15:00Z","title":"Vendor security review approved with condition","sender":"Omar Reed","body":"Security approved Nimbus if procurement adds the data-retention clause. Please review the final language.","project":"Nimbus"},
+{"id":"e8","kind":"email","date":"2026-07-15T09:30:00Z","title":"Nimbus procurement owner changed","sender":"Omar Reed","body":"Alicia now owns procurement follow-through. Route contract questions to her, not Dev.","project":"Nimbus"},
+{"id":"e9","kind":"email","date":"2026-07-15T18:05:00Z","title":"Annual security training","sender":"Compliance Bot","body":"Annual security training is due July 31. Estimated completion time: 25 minutes.","project":"Compliance"},
+{"id":"e10","kind":"email","date":"2026-07-16T13:45:00Z","title":"Remote work policy update","sender":"People Operations","body":"Starting August 1, travel days require manager approval in the HR portal. Existing approved travel is unaffected.","project":"Policy"},
+{"id":"e11","kind":"email","date":"2026-07-16T17:20:00Z","title":"Customer council notes","sender":"Leo Martinez","body":"Design partners want clearer migration guidance. We added an onboarding checklist.","project":"Atlas"},
+{"id":"e12","kind":"email","date":"2026-07-17T10:10:00Z","title":"Weekly product newsletter","sender":"Product Weekly","body":"Seven links, community events, and industry headlines.","project":"General"},
+{"id":"e13","kind":"email","date":"2026-07-17T14:00:00Z","title":"Build pipeline notification","sender":"CI Bot","body":"Build 8821 completed successfully on main.","project":"General"},
+{"id":"e14","kind":"email","date":"2026-07-18T12:35:00Z","title":"Atlas deck comments","sender":"Jon Bell","body":"Please tighten slide 4 around phased rollout rationale before Tuesday's review.","project":"Atlas"},
+{"id":"e15","kind":"email","date":"2026-07-19T15:10:00Z","title":"Analytics patch validated","sender":"Nina Patel","body":"Revised data will land Monday evening; use only the refreshed dashboard.","project":"Analytics"},
+{"id":"e16","kind":"email","date":"2026-07-20T09:05:00Z","title":"Reminder: launch review tomorrow","sender":"Maya Chen","body":"Be ready to explain the phased launch decision and revised date.","project":"Atlas"}
+]
+
